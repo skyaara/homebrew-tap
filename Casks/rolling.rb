@@ -2,8 +2,7 @@ cask "rolling" do
   version "0.1.2"
   sha256 "8f551f4bb21d340310ee157e5ab3f57df6867384fdbf77fd270188c92ea9803b"
 
-  url "https://github.com/skyaara/rolling/releases/download/v#{version}/Rolling-#{version}.dmg",
-      verified: "github.com/skyaara/rolling/"
+  url "https://github.com/skyaara/rolling/releases/download/v#{version}/Rolling-#{version}.dmg"
   name "Rolling"
   desc "Record any app's window as a polished demo video"
   homepage "https://rolling.aakashreddy.com/"
