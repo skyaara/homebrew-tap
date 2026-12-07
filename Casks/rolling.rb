@@ -1,6 +1,6 @@
 cask "rolling" do
-  version "1.0.2"
-  sha256 "eca8e9c7dddfbbecc9737cb7f3d798d6df6efddee52dc1988c0ea35b6c596469"
+  version "1.0.3"
+  sha256 "006ab423d3642db4fd19505e7ef0a453c85fe7249af0ec7ad6bb4726e4a6eca7"
 
   url "https://github.com/skyaara/rolling/releases/download/v#{version}/Rolling-#{version}.dmg"
   name "Rolling"
