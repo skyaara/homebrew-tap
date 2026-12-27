@@ -1,15 +1,15 @@
 cask "rolling" do
-  version "1.0.4"
-  sha256 "26f79fe82eedf2c34356e424cff5c8299c4fa2581b4254486ecd4484fe7edfd1"
+  version "2.0.0"
+  sha256 "d724bda7d4175cb0b560fe3dab9ba1c2025320cd16536cd7aa665a576771a09a"
 
-  url "https://github.com/skyaara/rolling/releases/download/v#{version}/Rolling-#{version}.dmg"
+  url "https://github.com/skyaara/rolling/releases/download/v#{version}/Rolling.dmg"
   name "Rolling"
   desc "Record any app's window as a polished demo video"
   homepage "https://rolling.aakashreddy.com/"
 
   livecheck do
-    url "https://rolling.aakashreddy.com/appcast.xml"
-    strategy :sparkle, &:short_version
+    url :url
+    strategy :github_latest
   end
 
   auto_updates true
